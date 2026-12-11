@@ -24,7 +24,7 @@ If you just clone the project throught Git and attempt to run it, you'll get err
 
 First, [build libsm64](https://github.com/libsm64/libsm64?tab=readme-ov-file#building-on-windows) and then copy (don't move) the genereated dynamic library from the `extension/libsm64/dist/` folder into `addons/libsm64_godot/extension/bin`.
 
-Setup the [requirements for building Godot for your platform of choice](https://docs.godotengine.org/en/stable/contributing/development/compiling/index.html#toc-devel-compiling) (If compiling for Windows, use the MinGW 64 enviroment you used to compile libsm64). Then, run the following command from inside of the `extension` folder to compile the GDExtension. It will automatically copy the generated binary into `addons/libsm64_godot/extension/bin`.
+Setup the [requirements for building Godot for your platform of choice](https://docs.godotengine.org/en/stable/engine_details/development/compiling/index.html#toc-devel-compiling) (If compiling for Windows, use the MinGW 64 enviroment you used to compile libsm64). Then, run the following command from inside of the `extension` folder to compile the GDExtension. It will automatically copy the generated binary into `addons/libsm64_godot/extension/bin`.
 
 - For debug build: `scons target=template_debug use_mingw=yes`
 - For release build: `scons target=template_release use_mingw=yes`
